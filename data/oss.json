@@ -1,0 +1,47 @@
+[
+    {
+        "id": 1,
+        "projectName": "i18n-file-generator",
+        "description": "This Node.js module simplifies i18n translation file management, making it effortless to generate and manage multiple translation files. It streamlines the localization process, providing an efficient and convenient solution for your projects.",
+        "imageUrl": "icons/npm-logo-red.png",
+        "packageUrl": "https://www.npmjs.com/package/i18n-file-generator",
+        "repoUrl": "https://github.com/shiv-source/i18n-file-generator",
+        "docsUrl": "https://github.com/shiv-source/mapify-cli#readme"
+    },
+    {
+        "id": 2,
+        "projectName": "ngx-razorpay",
+        "description": "Angular library for integrating the Razorpay payment gateway, compatible with both Single Page Applications (SPA) and Server-Side Rendering (SSR).",
+        "imageUrl": "icons/npm-logo-red.png",
+        "packageUrl": "https://www.npmjs.com/package/ngx-razorpay",
+        "repoUrl": "https://github.com/shiv-source/ngx-razorpay",
+        "docsUrl": "https://github.com/shiv-source/ngx-razorpay#readme"
+    },
+    {
+        "id": 3,
+        "projectName": "mapify-cli",
+        "description": "mapify-cli is a CLI tool for generating sitemap.xml files for various frontend frameworks such as Angular, React, Vue, and more. It simplifies the creation of sitemaps by using a configuration file and automatically detects changes in your project files to update the lastmod attribute.",
+        "imageUrl": "icons/npm-logo-red.png",
+        "packageUrl": "https://www.npmjs.com/package/mapify-cli",
+        "repoUrl": "https://github.com/shiv-source/mapify-cli",
+        "docsUrl": "https://github.com/shiv-source/mapify-cli#readme"
+    },
+    {
+        "id": 4,
+        "projectName": "ngx-typed2",
+        "description": "ngx-typed2 is an Angular library designed to seamlessly integrate Typed.js functionalities into Angular applications, compatible with both Single Page Applications (SPA) and Server-Side Rendering (SSR)",
+        "imageUrl": "icons/npm-logo-red.png",
+        "packageUrl": "https://www.npmjs.com/package/ngx-typed2",
+        "repoUrl": "https://github.com/shiv-source/ngx-typed2",
+        "docsUrl": "https://github.com/shiv-source/ngx-typed2#readme"
+    },
+    {
+        "id": 5,
+        "projectName": "markdown-query",
+        "description": "markdown-query is a versatile library for querying, updating, and manipulating Markdown content in JavaScript/TypeScript applications. It provides a set of methods to perform common tasks such as retrieving elements by ID, class, or tag, updating content, and more.",
+        "imageUrl": "icons/npm-logo-red.png",
+        "packageUrl": "https://www.npmjs.com/package/markdown-query",
+        "repoUrl": "https://github.com/shiv-source/markdown-query",
+        "docsUrl": "https://github.com/shiv-source/markdown-query#readme"
+    }
+]

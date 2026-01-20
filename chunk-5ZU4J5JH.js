@@ -1,0 +1,1 @@
+import{Db as i,Eb as a,Yb as r,dc as s,ma as o}from"./chunk-OYNPLNL4.js";var m=(()=>{let e=class e{};e.\u0275fac=function(n){return new(n||e)},e.\u0275cmp=o({type:e,selectors:[["app-login"]],standalone:!0,features:[s],decls:2,vars:0,template:function(n,l){n&1&&(i(0,"p"),r(1,"login works!"),a())}});let t=e;return t})();export{m as LoginComponent};
